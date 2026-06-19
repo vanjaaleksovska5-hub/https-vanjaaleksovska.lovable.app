@@ -1,0 +1,23 @@
+VA-Beauty/
+│
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── ServiceCard.jsx
+│   │   ├── BookingForm.jsx
+│   │   └── Confirmation.jsx
+│   │
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── Services.jsx
+│   │   └── Booking.jsx
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│
+├── public/
+│   ├── images/
+│
+├── package.json
+├── tailwind.config.js
+└── README.md
